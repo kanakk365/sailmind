@@ -25,15 +25,17 @@ export default function VesselsPage() {
             Overview of vessels, defects, audits , and ongoing classes.
           </p>
         </div>
-        <button
-          className="flex items-center gap-2 px-6 py-2.5 rounded-xl text-white font-medium shadow-md transition-shadow hover:shadow-lg cursor-pointer"
-          style={{
-            background: "linear-gradient(90deg, #1B6486 0%, #1F9EBD 100%)",
-          }}
-        >
-          <Plus className="w-5 h-5" />
-          Create Vessel
-        </button>
+        <Link href="/vessels/create">
+          <button
+            className="flex items-center gap-2 px-6 py-2.5 rounded-xl text-white font-medium shadow-md transition-shadow hover:shadow-lg cursor-pointer"
+            style={{
+              background: "linear-gradient(90deg, #1B6486 0%, #1F9EBD 100%)",
+            }}
+          >
+            <Plus className="w-5 h-5" />
+            Create Vessel
+          </button>
+        </Link>
       </div>
 
       {/* Content Card */}
