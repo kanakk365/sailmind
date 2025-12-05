@@ -47,7 +47,13 @@ export function Sidebar() {
 
       <nav className="flex-1 px-4 space-y-2 mt-4">
         {navItems.map((item) => {
-          const isActive = pathname === item.href;
+          // Check if current path matches or starts with the item href
+          // Special case: Dashboard (/) should only match exact path
+          const isActive =
+            item.href === "/"
+              ? pathname === "/"
+              : pathname.startsWith(item.href);
+
           return (
             <Link
               key={item.name}

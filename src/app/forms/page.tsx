@@ -60,7 +60,7 @@ export default function FormsPage() {
   return (
     <div className="space-y-6">
 
-      {/* <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Forms</h1>
           <p className="text-gray-500 mt-1">
@@ -78,8 +78,8 @@ export default function FormsPage() {
             Create Form
           </button>
         </Link>
-      </div> */}
-{/* 
+      </div>
+
       <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-8">
         <h2 className="text-lg font-semibold text-gray-900 mb-6">Forms</h2>
 
@@ -157,7 +157,7 @@ export default function FormsPage() {
             </button>
           </div>
         </div>
-      </div> */}
+      </div>
     </div>
   );
 }
