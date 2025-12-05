@@ -127,15 +127,17 @@ export default function FormsPage() {
                     {form.status}
                   </td>
                   <td className="px-6 py-6 text-center">
-                    <button
-                      className="px-6 py-2 rounded-lg text-white text-xs font-medium transition-shadow hover:shadow-md cursor-pointer"
-                      style={{
-                        background:
-                          "linear-gradient(90deg, #1B6486 0%, #1F9EBD 100%)",
-                      }}
-                    >
-                      View Details
-                    </button>
+                    <Link href="/forms/frm-123">
+                      <button
+                        className="px-6 py-2 rounded-lg text-white text-xs font-medium transition-shadow hover:shadow-md cursor-pointer"
+                        style={{
+                          background:
+                            "linear-gradient(90deg, #1B6486 0%, #1F9EBD 100%)",
+                        }}
+                      >
+                        View Details
+                      </button>
+                    </Link>
                   </td>
                 </tr>
               ))}
